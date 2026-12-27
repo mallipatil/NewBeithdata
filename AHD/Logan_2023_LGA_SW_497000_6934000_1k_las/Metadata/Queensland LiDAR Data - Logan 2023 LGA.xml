@@ -1,0 +1,491 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MD_Metadata xmlns="http://www.isotc211.org/2005/gmd" xmlns:gco="http://www.isotc211.org/2005/gco" xmlns:gmd="http://www.isotc211.org/2005/gmd" xmlns:gml="http://www.opengis.net/gml" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.isotc211.org/2005/gmd http://www.isotc211.org/2005/gmd/gmd.xsd http://www.opengis.net/gml http://www.isotc211.org/2005/gml/gml.xsd http://www.w3.org/1999/xlink http://www.isotc211.org/2005/xlink/xlinks.xsd">
+    <fileIdentifier>
+        <gco:CharacterString>{465dc37b-5b3f-461e-b5ae-f664fbd2439a}</gco:CharacterString>
+    </fileIdentifier>
+    <language>
+        <gco:CharacterString>eng</gco:CharacterString>
+    </language>
+    <characterSet>
+        <MD_CharacterSetCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_CharacterSetCode" codeListValue="utf8"/>
+    </characterSet>
+    <hierarchyLevel>
+        <MD_ScopeCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_ScopeCode" codeListValue="dataset">dataset
+        </MD_ScopeCode>
+    </hierarchyLevel>
+    <contact>
+        <CI_ResponsibleParty id="metadataContact">
+            <organisationName>
+                <gco:CharacterString>Department of Resources</gco:CharacterString>
+            </organisationName>
+            <positionName>
+                <gco:CharacterString>Senior Spatial Information Officer</gco:CharacterString>
+            </positionName>
+            <contactInfo>
+                <CI_Contact>
+                    <address>
+                        <CI_Address>
+                            <electronicMailAddress>
+                                <gco:CharacterString>support@spatial-qld-support.atlassian.net</gco:CharacterString>
+                            </electronicMailAddress>
+                        </CI_Address>
+                    </address>
+                </CI_Contact>
+            </contactInfo>
+            <role>
+                <CI_RoleCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#CI_RoleCode" codeListValue="pointOfContact">pointOfContact
+                </CI_RoleCode>
+            </role>
+        </CI_ResponsibleParty>
+    </contact>
+    <dateStamp>
+        <gco:Date>2024-11-14</gco:Date>
+    </dateStamp>
+    <metadataStandardName>
+        <gco:CharacterString>ISO 19115:2005, ANZLIC ISO 1.1</gco:CharacterString>
+    </metadataStandardName>
+    <metadataStandardVersion>
+        <gco:CharacterString>Minimum Validation</gco:CharacterString>
+    </metadataStandardVersion>
+    <referenceSystemInfo>
+        <MD_ReferenceSystem id="coordRefSystem">
+            <referenceSystemIdentifier>
+                <RS_Identifier>
+                    <authority>
+                        <CI_Citation>
+                            <title>
+                                <gco:CharacterString>EPSG Geodetic Parameter Dataset</gco:CharacterString>
+                            </title>
+                            <date>
+                                <CI_Date>
+                                    <date>
+                                        <gco:Date>2023-11-30</gco:Date>
+                                    </date>
+                                    <dateType>
+                                        <CI_DateTypeCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#CI_DateTypeCode" codeListValue="revision">revision
+                                        </CI_DateTypeCode>
+                                    </dateType>
+                                </CI_Date>
+                            </date>
+                            <edition>
+                                <gco:CharacterString>v11.0001</gco:CharacterString>
+                            </edition>
+                        </CI_Citation>
+                    </authority>
+                    <code>
+                        <gco:CharacterString>EPSG:7856</gco:CharacterString>
+                    </code>
+                </RS_Identifier>
+            </referenceSystemIdentifier>
+        </MD_ReferenceSystem>
+    </referenceSystemInfo>
+    <referenceSystemInfo>
+        <MD_ReferenceSystem id="projection">
+            <referenceSystemIdentifier>
+                <RS_Identifier>
+                    <authority gco:nilReason="unknown"/>
+                    <code>
+                        <gco:CharacterString>MGA z56</gco:CharacterString>
+                    </code>
+                    <codeSpace>
+                        <gco:CharacterString>Projection</gco:CharacterString>
+                    </codeSpace>
+                </RS_Identifier>
+            </referenceSystemIdentifier>
+        </MD_ReferenceSystem>
+    </referenceSystemInfo>
+    <referenceSystemInfo>
+        <MD_ReferenceSystem id="horizDatum">
+            <referenceSystemIdentifier>
+                <RS_Identifier>
+                    <authority gco:nilReason="unknown"/>
+                    <code>
+                        <gco:CharacterString>GDA2020</gco:CharacterString>
+                    </code>
+                    <codeSpace>
+                        <gco:CharacterString>Horizontal Datum</gco:CharacterString>
+                    </codeSpace>
+                </RS_Identifier>
+            </referenceSystemIdentifier>
+        </MD_ReferenceSystem>
+    </referenceSystemInfo>
+    <referenceSystemInfo>
+        <MD_ReferenceSystem id="vertDatum">
+            <referenceSystemIdentifier>
+                <RS_Identifier>
+                    <authority gco:nilReason="unknown"/>
+                    <code>
+                        <gco:CharacterString>AHD, AusGeoid2020</gco:CharacterString>
+                    </code>
+                    <codeSpace>
+                        <gco:CharacterString>Vertical Datum</gco:CharacterString>
+                    </codeSpace>
+                </RS_Identifier>
+            </referenceSystemIdentifier>
+        </MD_ReferenceSystem>
+    </referenceSystemInfo>
+    <identificationInfo>
+        <MD_DataIdentification>
+            <citation>
+                <CI_Citation>
+                    <title>
+                        <gco:CharacterString>Queensland LiDAR Data - Logan 2023 LGA</gco:CharacterString>
+                    </title>
+                    <alternateTitle>
+                        <gco:CharacterString>Offline data</gco:CharacterString>
+                    </alternateTitle>
+                    <date>
+                        <CI_Date>
+                            <date>
+                                <gco:Date>2024-11-14</gco:Date>
+                            </date>
+                            <dateType>
+                                <CI_DateTypeCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#CI_DateTypeCode" codeListValue="publication"/>
+                            </dateType>
+                        </CI_Date>
+                    </date>
+                    <citedResponsibleParty>
+                        <CI_ResponsibleParty id="resourceCustodian">
+                            <organisationName>
+                                <gco:CharacterString>Department of Environment and Science</gco:CharacterString>
+                            </organisationName>
+                            <positionName>
+                                <gco:CharacterString/>
+                            </positionName>
+                            <role>
+                                <CI_RoleCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#CI_RoleCode" codeListValue="custodian">custodian
+                                </CI_RoleCode>
+                            </role>
+                        </CI_ResponsibleParty>
+                    </citedResponsibleParty>
+                    <citedResponsibleParty>
+                        <CI_ResponsibleParty id="resourceOwner">
+                            <organisationName>
+                                <gco:CharacterString>Department of Environment and Science</gco:CharacterString>
+                            </organisationName>
+                            <positionName>
+                                <gco:CharacterString/>
+                            </positionName>
+                            <role>
+                                <CI_RoleCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#CI_RoleCode" codeListValue="owner">owner
+                                </CI_RoleCode>
+                            </role>
+                        </CI_ResponsibleParty>
+                    </citedResponsibleParty>
+                    <presentationForm>
+                        <CI_PresentationFormCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#CI_PresentationFormCode" codeListValue="modelDigital">modelDigital</CI_PresentationFormCode>
+                    </presentationForm>
+                </CI_Citation>
+            </citation>
+            <abstract>
+                <gco:CharacterString>This project captured high resolution elevation data using LiDAR technology over Logan LGA between 12/08/2023 and 13/08/2023. LiDAR datasets and formats available for this project are listed under the heading Additional Information. These datasets are not downloadable via QSpatial. For data supply details please scroll down for the heading Point of Contact.</gco:CharacterString>
+            </abstract>
+            <purpose>
+                <gco:CharacterString>The Riverine Recovery Program requires LiDAR data acquisition and derivation of associated products covering the Ipswich LGA , Logan LGA ,Logan Creek catchment and Mid Fitzroy River Junction.</gco:CharacterString>
+            </purpose>
+            <status>
+                <MD_ProgressCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_ProgressCode" codeListValue="completed">completed
+                </MD_ProgressCode>
+            </status>
+            <pointOfContact>
+                <CI_ResponsibleParty>
+                    <organisationName>
+                        <gco:CharacterString>Department of Resources</gco:CharacterString>
+                    </organisationName>
+                    <positionName>
+                        <gco:CharacterString/>
+                    </positionName>
+                    <contactInfo>
+                        <CI_Contact>
+                            <address>
+                                <CI_Address>
+                                    <electronicMailAddress>
+                                        <gco:CharacterString/>
+                                    </electronicMailAddress>
+                                </CI_Address>
+                            </address>
+                        </CI_Contact>
+                    </contactInfo>
+                    <role>
+                        <CI_RoleCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#CI_RoleCode" codeListValue="pointOfContact"/>
+                    </role>
+                </CI_ResponsibleParty>
+            </pointOfContact>
+            <resourceMaintenance>
+                <MD_MaintenanceInformation>
+                    <maintenanceAndUpdateFrequency>
+                        <MD_MaintenanceFrequencyCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_MaintenanceFrequencyCode" codeListValue="notPlanned"/>
+                    </maintenanceAndUpdateFrequency>
+                </MD_MaintenanceInformation>
+            </resourceMaintenance>
+            <resourceFormat>
+                <MD_Format>
+                    <name>
+                        <gco:CharacterString>Point Cloud - LAS (1.4); Digital Terrain Model (DTM) - GeoTIFF + COG; Digital Surface Model (DSM) - COG; Digital Height Model (DHM) - COG; Canopy Height Model (CHM) - COG</gco:CharacterString>
+                    </name>
+                    <version>
+                        <gco:CharacterString>LAS 1.4</gco:CharacterString>
+                    </version>
+                </MD_Format>
+            </resourceFormat>
+            <descriptiveKeywords>
+                <MD_Keywords id="ThemeAnzlicThesaurus">
+                    <keyword><gco:CharacterString>LAND-Topography</gco:CharacterString></keyword><keyword><gco:CharacterString>PHOTOGRAPHY-AND-IMAGERY</gco:CharacterString></keyword><type>
+                        <MD_KeywordTypeCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_KeywordTypeCode" codeListValue="theme">theme
+                        </MD_KeywordTypeCode>
+                    </type>
+                    <thesaurusName>
+                        <CI_Citation>
+                            <title>
+                                <gco:CharacterString>ANZLIC Search Words</gco:CharacterString>
+                            </title>
+                            <date>
+                                <CI_Date>
+                                    <date gco:nilReason="unknown"/>
+                                    <dateType>
+                                        <CI_DateTypeCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#CI_DateTypeCode" codeListValue="publication">publication
+                                        </CI_DateTypeCode>
+                                    </dateType>
+                                </CI_Date>
+                            </date>
+                        </CI_Citation>
+                    </thesaurusName>
+                </MD_Keywords>
+            </descriptiveKeywords>
+            <descriptiveKeywords>
+                <MD_Keywords id="ThemeOtherThesaurus">
+                    <keyword><gco:CharacterString>Contours</gco:CharacterString></keyword><keyword><gco:CharacterString>ALS</gco:CharacterString></keyword><keyword><gco:CharacterString>LiDAR</gco:CharacterString></keyword><keyword><gco:CharacterString>DEM</gco:CharacterString></keyword><keyword><gco:CharacterString>Digital Elevation Model</gco:CharacterString></keyword><keyword><gco:CharacterString>Terrain</gco:CharacterString></keyword><keyword><gco:CharacterString>Topography</gco:CharacterString></keyword><keyword><gco:CharacterString>Logan_2023_LGA</gco:CharacterString></keyword><keyword><gco:CharacterString>Mid Fitzroy River Junction</gco:CharacterString></keyword><keyword><gco:CharacterString>Logan Creek Catchment</gco:CharacterString></keyword><keyword><gco:CharacterString>Logan LGA</gco:CharacterString></keyword><keyword><gco:CharacterString>Ipswich LGA</gco:CharacterString></keyword><type>
+                        <MD_KeywordTypeCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_KeywordTypeCode" codeListValue="theme">theme
+                        </MD_KeywordTypeCode>
+                    </type>
+                    <thesaurusName>
+                        <CI_Citation>
+                            <title>
+                                <gco:CharacterString>ANZLIC Search Words</gco:CharacterString>
+                            </title>
+                            <date>
+                                <CI_Date>
+                                    <date gco:nilReason="unknown"/>
+                                    <dateType>
+                                        <CI_DateTypeCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#CI_DateTypeCode" codeListValue="publication">publication
+                                        </CI_DateTypeCode>
+                                    </dateType>
+                                </CI_Date>
+                            </date>
+                            <otherCitationDetails>
+                                <gco:CharacterString>Theme keywords input by metadata publisher</gco:CharacterString>
+                            </otherCitationDetails>
+                        </CI_Citation>
+                    </thesaurusName>
+                </MD_Keywords>
+            </descriptiveKeywords>
+            <resourceConstraints>
+                <MD_SecurityConstraints id="resourceAccessConstraint">
+                    <useLimitation>
+                        <gco:CharacterString>Data available through the Queensland Spatial Help Centre.
+The State of Queensland, as represented by the Department of Resources, gives no warranty in relation to the data (including accuracy, reliability, completeness, or suitability for a particular purpose).</gco:CharacterString>
+                    </useLimitation>
+                    <classification>
+                        <MD_ClassificationCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_ClassificationCode" codeListValue="unclassified">unclassified
+                        </MD_ClassificationCode>
+                    </classification>
+                    <classificationSystem>
+                        <gco:CharacterString>Resource Access Level</gco:CharacterString>
+                    </classificationSystem>
+                </MD_SecurityConstraints>
+            </resourceConstraints>
+            <resourceConstraints>
+                <MD_LegalConstraints>
+                    <useLimitation>
+                        <gco:CharacterString>State of Queensland (Department of Environment, Tourism, Science and Innovation) 2023</gco:CharacterString>
+                    </useLimitation>
+                    <useConstraints>
+                        <MD_RestrictionCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_RestrictionCode" codeListValue="copyright">copyright
+                        </MD_RestrictionCode>
+                    </useConstraints>
+                </MD_LegalConstraints>
+            </resourceConstraints>
+            <resourceConstraints>
+                <MD_LegalConstraints>
+                    <useLimitation>
+                        <gco:CharacterString>This material is in the &lt;a rel='license' href='https://creativecommons.org/publicdomain/mark/1.0/'&gt;Public Domain&lt;/a&gt;.&lt;br/&gt; &lt;a rel='license' href='https://creativecommons.org/publicdomain/mark/1.0/'&gt;&lt;img alt='Public Domain Mark' title='Public Domain' style='border: 0;' src='https://licensebuttons.net/p/mark/1.0/88x31.png'/&gt;&lt;/a&gt;&lt;br/&gt; The Department of Resources requests attribution in the following manner:&lt;br/&gt; State of Queensland (Department of Environment, Tourism, Science and Innovation) 2023</gco:CharacterString>
+                    </useLimitation>
+                    <useConstraints>
+                        <MD_RestrictionCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_RestrictionCode" codeListValue="license">license
+                        </MD_RestrictionCode>
+                    </useConstraints>
+                </MD_LegalConstraints>
+            </resourceConstraints>
+            <resourceConstraints>
+                <MD_LegalConstraints id="intellectualPropertyRights">
+                    <useLimitation>
+                        <gco:CharacterString>Department of Environment, Tourism, Science and Innovation</gco:CharacterString>
+                    </useLimitation>
+                    <useConstraints>
+                        <MD_RestrictionCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_RestrictionCode" codeListValue="intellectualPropertyRights">intellectualPropertyRights
+                        </MD_RestrictionCode>
+                    </useConstraints>
+                </MD_LegalConstraints>
+            </resourceConstraints>
+            <spatialRepresentationType>
+                <MD_SpatialRepresentationTypeCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_SpatialRepresentationTypeCode" codeListValue="grid">grid
+                </MD_SpatialRepresentationTypeCode>
+            </spatialRepresentationType>
+            <spatialResolution>
+                <MD_Resolution>
+                    <distance>
+                        <gco:Distance uom="meters">1.0</gco:Distance>
+                    </distance>
+                </MD_Resolution>
+            </spatialResolution>
+            <language>
+                <gco:CharacterString>eng</gco:CharacterString>
+            </language>
+            <characterSet gco:nilReason="unknown"/>
+            <topicCategory>
+                <MD_TopicCategoryCode>elevation</MD_TopicCategoryCode>
+            </topicCategory>
+            <extent>
+                <EX_Extent>
+                    <geographicElement>
+                        <EX_GeographicBoundingBox>
+                            <westBoundLongitude>
+                                <gco:Decimal>152.7968619558048</gco:Decimal>
+                            </westBoundLongitude>
+                            <eastBoundLongitude>
+                                <gco:Decimal>153.29413624239697</gco:Decimal>
+                            </eastBoundLongitude>
+                            <southBoundLatitude>
+                                <gco:Decimal>-27.94400312257529</gco:Decimal>
+                            </southBoundLatitude>
+                            <northBoundLatitude>
+                                <gco:Decimal>-27.58281021899437</gco:Decimal>
+                            </northBoundLatitude>
+                        </EX_GeographicBoundingBox>
+                    </geographicElement>
+                    <temporalElement>
+                        <EX_TemporalExtent>
+                            <extent>
+                                <gml:TimePeriod frame="#ISO-8601" gml:id="timePeriod1">
+                                    <gml:beginPosition>2023-08-12</gml:beginPosition>
+                                    <gml:endPosition>2023-08-13</gml:endPosition>
+                                </gml:TimePeriod>
+                            </extent>
+                        </EX_TemporalExtent>
+                    </temporalElement>
+                </EX_Extent>
+            </extent>
+            <supplementalInformation>
+                <gco:CharacterString>DATA FORMATS: 
+- Classified Point Cloud [LAS] 
+- Digital Terrain Model (1 metre) [GeoTIFF; COG] 
+- Digital Surface Model (1 metre) [COG] 
+- Digital Height Model (1 metre) [COG] 
+- Canopy Height Model (1m) [COG]
+
+NAMING CONVENTION:
+Example: SW_123000_4567000_1km
+SW - Refers to the south-west coordinate of the tile (bottom left); 
+123000 - Coordinate easting of south-west tile corner; 
+4567000 - Coordinate northing of south-west tile corner;</gco:CharacterString>
+            </supplementalInformation>
+        </MD_DataIdentification>
+    </identificationInfo>
+    <dataQualityInfo>
+        <DQ_DataQuality>
+            <scope>
+                <DQ_Scope>
+                    <level>
+                        <MD_ScopeCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_ScopeCode" codeListValue="dataset">dataset
+                        </MD_ScopeCode>
+                    </level>
+                </DQ_Scope>
+            </scope>
+            <report>
+                <DQ_CompletenessOmission>
+                    <result>
+                        <DQ_ConformanceResult>
+                            <specification gco:nilReason="missing"/>
+                            <explanation>
+                                <gco:CharacterString>All products (point cloud, digital elevation model(s)) are available as 1km x 1km grid tiles for the project area</gco:CharacterString>
+                            </explanation>
+                            <pass gco:nilReason="inapplicable"/>
+                        </DQ_ConformanceResult>
+                    </result>
+                </DQ_CompletenessOmission>
+            </report>
+            <report>
+                <DQ_ConceptualConsistency>
+                    <result>
+                        <DQ_ConformanceResult>
+                            <specification gco:nilReason="missing"/>
+                            <explanation>
+                                <gco:CharacterString>The data custodian has undertaken standardised quality checking to assess consistency with project specifications. For each category of quality checking, it is determined whether the dataset Passes inspection or contains Minor or Major Issues. To determine whether this dataset will meet your project specific requirements, please refer to the full quality checking report, metadata, and original project specifications.
+
+Data Completeness and Correctness - Pass
+- No issues identified
+
+Spatial Accuracy - Pass
+- No issues identified
+
+Data Quality - Pass
+- No issues identified
+
+Ancillary File Completeness and Correctness - Pass
+- No issues identified</gco:CharacterString>
+                            </explanation>
+                            <pass gco:nilReason="inapplicable"/>
+                        </DQ_ConformanceResult>
+                    </result>
+                </DQ_ConceptualConsistency>
+            </report>
+            <report>
+                <DQ_AbsoluteExternalPositionalAccuracy>
+                    <result>
+                        <DQ_ConformanceResult>
+                            <specification gco:nilReason="missing"/>
+                            <explanation>
+                                <gco:CharacterString>Vertical Accuracy: +/- 0.2m @ 95% CI (2 Sigma); Horizontal Accuracy: +/- 0.6m @ 95% CI (2 Sigma)</gco:CharacterString>
+                            </explanation>
+                            <pass gco:nilReason="inapplicable"/>
+                        </DQ_ConformanceResult>
+                    </result>
+                </DQ_AbsoluteExternalPositionalAccuracy>
+            </report>
+            <lineage>
+                <LI_Lineage>
+                    <statement>
+                        <gco:CharacterString>{"point_cloud": {"lineage": "LiDAR", "point_density": "8.0", "accuracy_horiz": "0.6", "accuracy_verti": "0.2", "accuracy_confidence": "95% CI (2 Sigma)", "accuracy_notes": "\u200b\u200bValidated against ground control collected by Woolpert and supplied to DoR. Lidar data is shifted against the average of all points for Z. Lidar data is also checked against XY control to confirm that features such as line markings match up to the lidar data.\u200b", "class_details": {"0": {"name": "Created, never classified", "level": "ICSM L1"}, "1": {"name": "Unclassified", "level": "ICSM L1"}, "2": {"name": "Ground", "level": "ICSM L3"}, "3": {"name": "Low Vegetation", "level": "ICSM L2", "notes": "0m - 0.3m above ground"}, "4": {"name": "Medium Vegetation", "level": "ICSM L2", "notes": "0.3m - 2m above ground"}, "5": {"name": "High Vegetation", "level": "ICSM L2", "notes": "&gt;2m above ground"}, "6": {"name": "Buildings", "level": "ICSM L3"}, "7": {"name": "Low Noise", "level": "ICSM L1"}, "9": {"name": "Water", "level": "ICSM L3"}, "17": {"name": "Bridge Deck + Permanent Jetties", "level": "ICSM L3", "notes": "excludes bridge furniture, see class 65"}, "18": {"name": "High Noise", "level": "ICSM L1"}, "64": {"name": "Culvert", "level": "ICSM L3"}, "65": {"name": "Bridge Furniture", "level": "ICSM L3", "notes": "includes guard rails, supporting structures"}}, "class_descr": "\u200bData Filtering and Cleaning: Filtering and cleaning processes are applied to remove unwanted points, improving the accuracy and quality of the point cloud. Classification: Classification algorithms use features like point height, intensity, and geometric characteristics to assign points to specific classes. Ground Filtering: Ground filtering algorithms help create a Digital Elevation Model (DEM) by retaining only the points representing the ground surface. Ground classification routines in TerraScan to remove any non-ground points and generate an accurate ground surface.  Once the ground routine has been completed a manual quality control routine is done using aerial imagery, hill shades, cross-sections, and profiles within the TerraSolid software suite.  After this QC step, a peer review and supervisor manual inspection are completed on a percentage of the classified tiles based on the project size and variability of the terrain.", "tile_size": "1km x 1km Grid", "las_version": "LAS 1.4", "las_pdrf": "PDRF 6 and 8", "limitations": "\u200b\u200bBelow ground features have not been mapped. Features under dense canopy or shadow may not be visible or may be less accurate.\u200b The height and depth measurements of point clouds and digital terrain models (DTMs) over water bodies are often inaccurate due to the inherent challenges of light interaction with water surfaces.", "other_info": ""}, "dem": {"lineage": "LiDAR", "dem_products": {"chm": true, "dhm": true, "dsm": true, "dtm": true}, "resolution": "1.0", "accuracy_horiz": "0.6", "accuracy_verti": "0.2", "accuracy_confidence": "95% CI (2 Sigma)", "accuracy_notes": "\u200bValidated against ground control collected by Woolpert and supplied to DoR. Lidar data is shifted against the average of all points for Z.", "tile_size": "1km x 1km Grid", "limitations": "\u200b\u200bHydro-flattening has not been undertaken on non-tidal waterbodies lesser than 625m2 and watercourses with a shorter than 30m nominal width.\u200b", "other_info": ""}, "contour": {"lineage": "LiDAR", "interval": "0.25", "style": "Cartographic", "tile_size": "1km x 1km Grid", "limitations": "None", "other_info": ""}}</gco:CharacterString>
+                    </statement>
+                    <processStep>
+                        <LI_ProcessStep>
+                            <description>
+                                <gco:CharacterString>{"software": "HxMap4.3.0", "desc_processing": "\u200bPoint Cloud Generation: Collected data is processed to create a point cloud, which is a dense collection of points in a three-dimensional coordinate system. Swath matching: algorithms are employed to determine the optimal transformation (translation, rotation, and scaling) that aligns the overlapping points from different swaths Data Filtering and Cleaning: Filtering and cleaning processes are applied to remove unwanted points, improving the accuracy and quality of the point cloud. Classification: Classification algorithms use features like point height, intensity, and geometric characteristics to assign points to specific classes. Ground Filtering: Ground filtering algorithms help create a Digital Elevation Model (DEM) by retaining only the points representing the ground surface.  Digital Elevation Model (DEM) - The DEM was generated from the point cloud (class 2 \u2013 Ground and hydro derived synthetic points).  Terrain Grids were derived using LasTools blast2dem. This software reads LIDAR points from the LAS/LAZ format, triangulates them temporarily into a TIN, and then rasterises the TIN onto a DEM.  Blast2dem is built on streaming TINs via spatial finalization &amp; streaming Delaunay. Bridge Removal \u2013 bridges have been classified and excluded from DEM generation. Where the bridge crosses a river deemed &gt;30m wide, hydro flattening would have acted as breaklines and stopped any contours or DEM from crossing the river.", "desc_post_processing": "\u200bGround classification routines in TerraScan to remove any non-ground points and generate an accurate ground surface.  Once the ground routine has been completed a manual quality control routine is done using aerial imagery, hill shades, cross-sections, and profiles within the TerraSolid software suite.  After this QC step, a peer review and supervisor manual inspection are completed on a percentage of the classified tiles based on the project size and variability of the terrain.    Hydro-flattening was undertaken as per DOR guidelines, as part of an arcgis pro process.  Hydro-flattening features (polygons and break lines) are drawn manually to define the following:  Non-tidal water bodies with surface area greater than 625m2.  Non-tidal water courses greater than 30m nominal width (single channel) are hydro-flattened/hydro-sloped as appropriate for the gradient of the river."}</gco:CharacterString>
+                            </description>
+                        </LI_ProcessStep>
+                    </processStep>
+                    <source>
+                        <LI_Source>
+                            <description>
+                                <gco:CharacterString>{"project_name": "Logan_2023_LGA", "project_id": "QIEP0020003857", "driver": "Environmental Recovery Program", "supplier": "Woolpert", "customer": "Department of Environment and Science", "lidar": {"sensor": "Leica TerrainMapper-2 (92527)", "gnss_imu": "Litef LCI-100C 500 Hz", "wavelength": "1064", "flying_height": "2100.0", "flying_height_type": "above ground (m)", "runs_primary": 33, "runs_secondary": 21, "swath_width": 1529.0, "swath_overlap": 25.0, "max_returns": "15", "point_density": 8.0, "point_size": 0.5, "notes": ""}, "ground_control": {"sensor": "Leica GS15 GNSS", "acquisition_dates": " - ", "point_count": 70, "point_lineage": "\u200bAll points were captured using GNSS CORS solution. The surveys tied into local government survey marks with known coordinates. These marks were used to adjust the surveyed features to the local government survey marks. PM40725, PM61703, PM3877 &amp; PM75990 have been referenced.\u200b"}}</gco:CharacterString>
+                            </description>
+                        </LI_Source>
+                    </source>
+                </LI_Lineage>
+            </lineage>
+        </DQ_DataQuality>
+    </dataQualityInfo>
+    <metadataConstraints>
+        <MD_SecurityConstraints>
+            <useLimitation>
+                <gco:CharacterString>Public</gco:CharacterString>
+            </useLimitation>
+            <classification>
+                <MD_ClassificationCode codeList="http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_ClassificationCode" codeListValue="unclassified"/>
+            </classification>
+            <classificationSystem>
+                <gco:CharacterString>Metadata Access Level</gco:CharacterString>
+            </classificationSystem>
+        </MD_SecurityConstraints>
+    </metadataConstraints>
+</MD_Metadata>
